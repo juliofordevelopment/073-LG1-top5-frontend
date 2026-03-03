@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/styles/expense-list.module.css"],"sourcesContent":[".container {\n  width: 100%;\n}\n\n.loading {\n  text-align: center;\n  padding: 40px;\n  color: #7f8c8d;\n}\n"],"names":[],"mappings":"AAAA;;;;AAIA"}}]
+}

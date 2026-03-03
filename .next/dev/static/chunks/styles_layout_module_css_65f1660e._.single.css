@@ -1,0 +1,22 @@
+/* [project]/styles/layout.module.css [client] (css) */
+.layout-module__tIeA0q__layout {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+.layout-module__tIeA0q__title {
+  text-align: center;
+  color: #2c3e50;
+  margin: 20px 0 5px;
+  font-size: 28px;
+}
+
+.layout-module__tIeA0q__subtitle {
+  text-align: center;
+  color: #7f8c8d;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/*# sourceMappingURL=styles_layout_module_css_65f1660e._.single.css.map*/

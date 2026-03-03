@@ -1,0 +1,179 @@
+/* ---- The expense card ---- */
+.expenseCard {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 10px;
+  background-color: white;
+}
+
+/* Change border color based on status */
+.waiting_for_review {
+  border-color: #f39c12;
+  border-width: 2px;
+}
+
+.completed {
+  opacity: 0.8;
+}
+
+/* ---- Header row with expense info ---- */
+.expenseHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.expenseId {
+  font-weight: bold;
+  color: #2c3e50;
+  font-size: 13px;
+}
+
+.employee {
+  color: #555;
+  min-width: 120px;
+}
+
+.description {
+  flex: 1;
+  color: #333;
+}
+
+.amount {
+  font-weight: bold;
+  font-size: 16px;
+  min-width: 90px;
+  text-align: right;
+}
+
+.category {
+  background-color: #ecf0f1;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #7f8c8d;
+}
+
+/* ---- Process button ---- */
+.processBtn {
+  padding: 6px 16px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.processBtn:hover {
+  background-color: #2980b9;
+}
+
+.processBtn:disabled {
+  background-color: #bdc3c7;
+  cursor: not-allowed;
+}
+
+/* ---- Review panel (human-in-the-loop UI) ---- */
+.reviewPanel {
+  margin-top: 12px;
+  padding: 12px;
+  background-color: #fef9e7;
+  border: 1px solid #f39c12;
+  border-radius: 6px;
+}
+
+.reviewTitle {
+  color: #e67e22;
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.reviewInfo {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.reviewInfo p {
+  margin: 4px 0;
+}
+
+.reviewActions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rejectReasonInput {
+  flex: 1;
+  padding: 6px 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.approveBtn {
+  padding: 6px 16px;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.approveBtn:hover {
+  background-color: #219a52;
+}
+
+.rejectBtn {
+  padding: 6px 16px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.rejectBtn:hover {
+  background-color: #c0392b;
+}
+
+.approveBtn:disabled,
+.rejectBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ---- Result display ---- */
+.result {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.result.approved {
+  background-color: #eafaf1;
+  color: #27ae60;
+}
+
+.result.rejected {
+  background-color: #fdedec;
+  color: #e74c3c;
+}
+
+.decision {
+  font-weight: bold;
+}
+
+.reason {
+  font-size: 13px;
+  opacity: 0.8;
+}
